@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "inquirer": "^16.0.3",
+    "qr-image": "^3.2.0"
+  }
+}
